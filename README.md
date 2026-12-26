@@ -13,3 +13,16 @@ cat /output/entry.txt
 
 `main.py` creates `/output` if needed and writes the entry to
 `/output/entry.txt`.
+
+## Why this line
+
+The recipe is written as a bench ledger, not a poem: the title line carries
+the exact numbers (10.00g concentrate, 20% parfum, 50.00g batch) and every
+ingredient is weighed to two decimals, totalling exactly 10.00g. Black
+coffee (2.40g) deliberately outweighs vanilla (2.20g) so the blend stays a
+deep, bitter gourmand rather than a sweet cafe dessert; jasmine, orange
+blossom and pear are kept in check, and patchouli plus cedar ground it
+without swamping it. Mixing order (base, heart, bright top last), 14 days
+of maceration plus 7 days curing, and a 24-hour patch test are all spelled
+out for a first-time mixer. It is an original inspired-by formula, not the
+proprietary one.
